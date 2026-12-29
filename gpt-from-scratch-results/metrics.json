@@ -1,0 +1,18 @@
+[
+  {
+    "model": "Bigram",
+    "parameters": 4225,
+    "steps": 500,
+    "validation_loss": 2.547925519943237,
+    "perplexity": 12.780563239712558,
+    "seconds": 1.7269404740000027
+  },
+  {
+    "model": "GPT",
+    "parameters": 824897,
+    "steps": 2000,
+    "validation_loss": 1.726454144716263,
+    "perplexity": 5.620688384312001,
+    "seconds": 53.861940887999936
+  }
+]
